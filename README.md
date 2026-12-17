@@ -40,67 +40,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global demand planning and inventory optimization software market is valued at approximately **$5.2B–$7.8B** in 2025 and projected to reach **$6.5B–$11.4B** in 2026 (growing at ~9%–14% CAGR). The sector exhibits a **hybrid structure**: it is **moderately concentrated** at the enterprise tier among major ERP and supply chain suites (e.g., SAP, Oracle, Kinaxis, Blue Yonder, ToolsGroup), while remaining **highly fragmented** in the SMB and mid-market layers due to a proliferation of specialized, AI-native SaaS platforms.
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[Sage Inventory Planner](https://inventory-planner.com)**  
-
-  Cloud-based demand forecasting and inventory replenishment platform for e-commerce and retail brands offering automated purchasing recommendations, open-to-buy (OTB) planning, and overstock alerts.
-
-
-
-- **[Netstock](https://netstock.com)**  
-
-  Predictive supply chain and inventory optimization SaaS integrating with major ERPs to automate demand planning, dynamic safety stock calculations, and supplier performance tracking.
-
-
-
-- **[StockTrim](https://stocktrim.com)**  
-
-  AI-powered inventory forecasting and replenishment software designed for SMEs to calculate optimal reorder quantities, lead-time buffers, and seasonal demand curves.
-
-
-
-- **[EazyStock](https://eazystock.com)**  
-
-  Cloud inventory optimization tool extending ERP systems with automated demand forecasting, ABC/XYZ inventory classification, multi-location redistribution, and dynamic reorder rules.
-
-
-
-- **[Lokad](https://lokad.com)**  
-
-  Quantitative supply chain optimization platform utilizing probabilistic forecasting and differentiable programming (Envision) to optimize inventory allocation, pricing, and production.
-
-
-
-- **[Flieber](https://flieber.com)**  
-
-  Multi-channel inventory planning and replenishment platform built for modern omnichannel retail brands to synchronize sales velocity, lead times, and 3PL warehouse transfers.
-
-
-
-- **[Cogsy](https://cogsy.com)**  
-
-  Operations and inventory planning platform helping direct-to-consumer brands forecast demand, simulate growth scenarios, and generate purchase orders automatically.
-
-
-
-- **[Prediko](https://prediko.io)**  
-
-  AI-driven inventory planning and raw-material MRP platform for Shopify and omnichannel brands offering SKU-level demand forecasts, buying tables, and supplier PO tracking.
-
-
-
-- **[Anvyl (by Sage / Supply Chain Platform)](https://anvyl.com)**  
-
-  Supplier relationship and production-to-warehouse visibility platform tracking purchase orders, manufacturing milestones, and inbound inventory timelines.
-
-
-
-- **[ToolsGroup (SO99+)](https://toolsgroup.com)**  
-
-  Enterprise supply chain planning and Multi-Echelon Inventory Optimization (MEIO) suite delivering probabilistic demand modeling and service-level-driven replenishment.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[ToolsGroup (SO99+)](https://toolsgroup.com)** | Enterprise supply chain planning and Multi-Echelon Inventory Optimization (MEIO) suite delivering probabilistic demand modeling and service-level-driven replenishment. | Starts around **$500/user/month** (plus $30k–$100k+ implementation fees). | No free tier or self-serve trial; requires custom demo & scoping session. | **~$50M–$70M+** est. annual revenue (Accel-KKR backed) |
+| **[Netstock](https://netstock.com)** | Predictive supply chain and inventory optimization SaaS integrating with major ERPs to automate demand planning, dynamic safety stock calculations, and supplier performance tracking. | Starts at **$900/month** ($10,800/year annual commitment). | No free tier or self-serve trial; requires scheduled live demo & ROI assessment. | **~$30M** est. ARR (Strattam Capital backed) |
+| **[EazyStock](https://eazystock.com)** | Cloud inventory optimization tool extending ERP systems with automated demand forecasting, ABC/XYZ inventory classification, multi-location redistribution, and dynamic reorder rules. | Starts around **$640–$750/month** (Professional edition, billed annually). | No free tier or self-serve trial; requires personalized ERP demo. | Subsidiary of **Syncron** (valued in hundreds of millions; Battery Ventures backed) |
+| **[Sage Inventory Planner](https://inventory-planner.com)** | Cloud-based demand forecasting and inventory replenishment platform for e-commerce and retail brands offering automated purchasing recommendations, open-to-buy (OTB) planning, and overstock alerts. | **$119.99/month** (Essentials Shopify plan); **$250–$300+/month** (Standard multi-channel). | No free forever plan; guided free trial / demo environment available for data syncing. | Acquired for **$10M** (Brightpearl, 2020) → **$360M** Brightpearl deal (Sage Group, 2022) |
+| **[Anvyl (by Sage / Supply Chain Platform)](https://anvyl.com)** | Supplier relationship and production-to-warehouse visibility platform tracking purchase orders, manufacturing milestones, and inbound inventory timelines. | Custom enterprise quote (typically **$1,000+/month** based on SKU & PO volume). | No free tier or free trial; requires sales demo. | **~$4.7M–$5.8M** est. ARR; **$60M** valuation (2022); acquired by Sage (2024) |
+| **[Flieber](https://flieber.com)** | Multi-channel inventory planning and replenishment platform built for modern omnichannel retail brands to synchronize sales velocity, lead times, and 3PL warehouse transfers. | Starts at **$299/month** (Self-Serve Essentials). | **14-day free trial** (no credit card required, full live channel sync). | **~$1.5M** est. ARR; **~$48M** post-money valuation (Series A) |
+| **[Prediko](https://prediko.io)** | AI-driven inventory planning and raw-material MRP platform for Shopify and omnichannel brands offering SKU-level demand forecasts, buying tables, and supplier PO tracking. | Starts at **$49/month** (Starter, <$100k annual revenue); **$119/month** (Scale-up). | **14-day free trial** via Shopify App Store (unlimited SKUs & POs during trial). | **~$1.4M** est. ARR; **$6.65M** total VC funding |
+| **[Cogsy](https://cogsy.com)** | Operations and inventory planning platform helping direct-to-consumer brands forecast demand, simulate growth scenarios, and generate purchase orders automatically. | **$199/month** flat rate (core forecasting & PO suite). | **14-day free trial** via Shopify (live store data sync). | **$6.6M** total VC funding (~$5M–$10M seed valuation) |
+| **[Lokad](https://lokad.com)** | Quantitative supply chain optimization platform utilizing probabilistic forecasting and differentiable programming (Envision) to optimize inventory allocation, pricing, and production. | Starts around **$3,500/month** (AI Pilot / baseline enterprise package). | No free tier or self-serve trial; requires live demo & scoping session. | Privately held (undisclosed revenue/valuation; enterprise-focused) |
+| **[StockTrim](https://stocktrim.com)** | AI-powered inventory forecasting and replenishment software designed for SMEs to calculate optimal reorder quantities, lead-time buffers, and seasonal demand curves. | Starts at **$199/month** (GMV-based scaling). | **14-day free trial** (no credit card required, live ERP/store sync). | Privately held (undisclosed revenue/valuation; SMB-focused) |
 
 
 
