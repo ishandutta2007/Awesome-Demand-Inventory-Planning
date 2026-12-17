@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Demand-Inventory-Planning/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Demand-Inventory-Planning?style=flat-square" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Demand-Inventory-Planning/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Demand-Inventory-Planning?style=flat-square" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Demand-Inventory-Planning/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -71,7 +71,7 @@ The global demand planning and inventory optimization software market is valued 
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
 - **[Apache Superset](https://github.com/apache/superset)** [![GitHub Repo stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Modern open-source BI and data exploration platform used to build executive inventory turnover, GMROI, dead-stock, and forecast accuracy (MAPE/WAPE) dashboards.
@@ -279,3 +279,12 @@ If you found this curated list helpful:
 - **[SciPy (`scipy.stats` & `scipy.optimize`)](https://github.com)** — Foundational scientific Python library for modeling lead-time demand distributions (Poisson, Negative Binomial, Gamma) and service-level fill rates.
 
 - **[Apache Superset](https://github.com)** — Modern open-source BI and data exploration platform used to build executive inventory turnover, GMROI, dead-stock, and forecast accuracy (MAPE/WAPE) dashboards.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Demand-Inventory-Planning&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Demand-Inventory-Planning_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Demand-Inventory-Planning_growth.svg">
+  </picture>
+</a>
